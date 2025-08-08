@@ -1,0 +1,4 @@
+id,title,description,priority,status
+1,Printer Issue,Printer not working in office,High,Open
+2,Email Setup,Need email configured on new laptop,Medium,Open
+3,Password Reset,User cannot access email,Low,Open
